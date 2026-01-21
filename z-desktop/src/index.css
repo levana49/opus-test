@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* ========================================
+   Z-Desktop 主题系统 - CSS 变量定义
+   ======================================== */
+
+:root {
+  /* 主色调 */
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-accent: #22D3EE;
+  --color-accent-hover: #06B6D4;
+
+  /* 语义色 */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* 默认使用暗色主题 */
+  --color-bg-nav: #0F172A;
+  --color-bg-tool: #1E293B;
+  --color-bg-panel: #334155;
+  --color-bg-desktop: #1E293B;
+  --color-bg-card: #1E293B;
+
+  /* 文本颜色 */
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+
+  /* 边框颜色 */
+  --color-border: #334155;
+  --color-border-hover: #475569;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+
+  /* 尺寸 */
+  --nav-width: 64px;
+  --tool-panel-width: 240px;
+  --property-panel-width: 280px;
+  --log-panel-height: 200px;
+  --task-switcher-height: 44px;
+
+  /* 动画 */
+  --transition-fast: 150ms ease-out;
+  --transition-normal: 200ms ease-out;
+  --transition-slow: 300ms ease-out;
+}
+
+/* 亮色主题 */
+[data-theme="light"] {
+  --color-bg-nav: #1E293B;
+  --color-bg-tool: #F1F5F9;
+  --color-bg-panel: #FFFFFF;
+  --color-bg-desktop: #F8FAFC;
+  --color-bg-card: #FFFFFF;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94A3B8;
+
+  --color-border: #E2E8F0;
+  --color-border-hover: #CBD5E1;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* 全局样式重置 */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  background-color: var(--color-bg-desktop);
+  color: var(--color-text-primary);
+  overflow: hidden;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-hover);
+}
+
+/* 选中文本样式 */
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
